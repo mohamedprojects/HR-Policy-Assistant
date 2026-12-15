@@ -1,0 +1,15 @@
+services:
+  app:
+    build: .
+    env_file: .env
+    environment:
+      AUDIT_DB_PATH: /app/storage/audit.db
+    ports:
+      - "8000:8000"
+    volumes:
+      - audit-data:/app/storage    # SQLite file lives here → survives rebuilds
+      - uploads:/app/uploads       # uploaded documents
+
+volumes:
+  audit-data:
+  uploads:

@@ -1,0 +1,86 @@
+{# Modified from github.com/entbappy/Enterprise-IT-Support-Agentic-RAG-Copilot (Apache-2.0); see NOTICE. #}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ app_name }}</title>
+  <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+  <div class="layout">
+
+    <!-- ===== Sidebar ===== -->
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="logo">HR</div>
+        <div>
+          <h1>{{ app_name }}</h1>
+          <p class="muted">YYY Company · internal HR support</p>
+        </div>
+      </div>
+
+      <div id="health" class="status">
+        <span class="dot"></span><span id="health-text">Checking server…</span>
+      </div>
+
+      <section class="card">
+        <h2>How it works</h2>
+        <ol class="flow">
+          <li>Decide if the question needs company knowledge</li>
+          <li>Search the company documents</li>
+          <li>Check whether the evidence is good enough</li>
+          <li>If not, search the web</li>
+          <li>Rewrite the question and retry if needed</li>
+        </ol>
+      </section>
+
+      <section class="card">
+        <h2>Try asking</h2>
+        <button type="button" class="example" data-q="How many vacation days do I get after 6 years?">Vacation days</button>
+        <button type="button" class="example" data-q="How do I check my remaining leave?">Remaining leave</button>
+        <button type="button" class="example" data-q="Who do I contact about a payslip error?">Payslip error</button>
+        <button type="button" class="example" data-q="Hello!">Just say hello</button>
+      </section>
+
+      <section class="card">
+        <h2>Add a company document</h2>
+        <p class="muted small">Admins only · PDF, TXT, MD or DOCX · max 10 MB</p>
+        <form id="upload-form">
+          <label for="admin-key">Admin key</label>
+          <input id="admin-key" type="password" autocomplete="off" placeholder="X-Admin-Key">
+          <label for="file">Document</label>
+          <input id="file" type="file" accept=".pdf,.txt,.md,.docx">
+          <button id="upload-btn" type="submit">Upload and index</button>
+        </form>
+        <p id="upload-status" class="upload-status" role="status"></p>
+      </section>
+    </aside>
+
+    <!-- ===== Chat ===== -->
+    <main class="chat">
+      <div id="messages" class="messages" aria-live="polite">
+        <div class="msg msg-bot">
+          <div class="bubble">
+            Hi! Ask me about HR policies.
+            I check the company documents first, and I always show where my answer comes from.
+          </div>
+        </div>
+      </div>
+
+      <p class="privacy-note">
+        Please don't include names, health details or other personal information. Questions are logged
+        and may be sent to external AI and web search services. For a confidential matter, contact HR directly.
+      </p>
+
+      <form id="chat-form" class="composer">
+        <textarea id="question" rows="2" maxlength="2000"
+                  placeholder="Ask an HR question… (Enter to send, Shift+Enter for a new line)"></textarea>
+        <button id="send-btn" type="submit">Send</button>
+      </form>
+    </main>
+
+  </div>
+  <script src="/static/js/app.js"></script>
+</body>
+</html>

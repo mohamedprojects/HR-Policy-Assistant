@@ -1,0 +1,13 @@
+HR Policy Assistant (Agentic RAG)
+
+This project includes code derived from:
+
+  Enterprise IT Support Agentic RAG Copilot
+  https://github.com/entbappy/Enterprise-IT-Support-Agentic-RAG-Copilot
+  Licensed under the Apache License, Version 2.0
+
+The original code was modified: the domain changed from IT support to HR
+policies, the LLM, embeddings and web search setup were reworked, and the
+agent, API, document ingestion, interface, audit log, Docker setup and
+documentation were extended or rewritten. Files that build on the original
+code say so in their first line.

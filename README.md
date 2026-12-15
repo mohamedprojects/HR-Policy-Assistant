@@ -6,6 +6,8 @@ Built with **LangGraph, FastAPI, Google Gemini, HuggingFace embeddings, Pinecone
 
 > Learning project, based on [entbappy/Enterprise-IT-Support-Agentic-RAG-Copilot](https://github.com/entbappy/Enterprise-IT-Support-Agentic-RAG-Copilot) and reworked step by step with a free stack and several reliability and security improvements.
 
+![Chat page showing one answer from company documents and one from web search, with its sources and decision steps](docs/screenshot.png)
+
 ---
 
 ## Table of contents
@@ -147,6 +149,8 @@ HR-Policy-Assistant/
 │   └── main.py                  # FastAPI app, startup, static files, UI route
 ├── data/
 │   └── sample_kb/               # sample HR documents (leave, remote work, benefits, conduct)
+├── docs/
+│   └── screenshot.png           # image used in this README
 ├── templates/
 │   └── index.html               # chat page
 ├── static/

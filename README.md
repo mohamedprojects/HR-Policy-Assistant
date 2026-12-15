@@ -4,8 +4,6 @@ An internal assistant that answers employees' HR questions from **private compan
 
 Built with **LangGraph, FastAPI, Google Gemini, HuggingFace embeddings, Pinecone, Tavily, SQLite and Docker**, and runs entirely on **free tiers**.
 
-> Learning project, based on [entbappy/Enterprise-IT-Support-Agentic-RAG-Copilot](https://github.com/entbappy/Enterprise-IT-Support-Agentic-RAG-Copilot) and reworked step by step with a free stack and several reliability and security improvements.
-
 ![Chat page showing one answer from company documents and one from web search, with its sources and decision steps](docs/screenshot.png)
 
 ---
